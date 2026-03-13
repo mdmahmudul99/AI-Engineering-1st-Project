@@ -6,9 +6,128 @@
 
 html {
     font-size: 20px;
+    height: 100%;
+    width: 100%;
 }
 
 body {
     height: 100vh;
-    width: 100vh;
+    width: 40rem;
+    margin: auto;
+}
+
+p {
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Header */
+
+header img {
+    height: 7rem;
+    width: 25rem;
+    margin: 1.5rem 5rem;
+}
+
+header div {
+    height: 10rem;
+    width: 35rem;
+    background-color: black;
+    margin: auto;
+}
+
+
+/* label */
+label {
+    display: block;
+    font-size: 1.5rem;
+    margin: 1.5rem auto;
+    text-align: center;
+    width: 60%;
+}
+
+/* Input section */
+
+#plus_btn {
+    height: 3rem;
+    width: 3rem;
+}
+
+#plus_img {
+    width: 2rem;
+}
+
+#ticker_input {
+    font-size: 2rem;
+    width: 25rem;
+    padding: 0.5rem 1rem;
+    height: 3rem;
+}
+
+#input_div {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 1rem;
+}
+
+/* Single Ticker Span */
+
+.single_ticker_span {
+    font-size: 1.3rem;
+    margin: 0 0.5rem;
+}
+
+/* GENERATE REPORT Btn */
+
+#generate_report {
+    font-size: 2rem;
+    padding: 0.5rem 1.5rem;
+    background-color: rgba(59, 255, 59, 0.587);
+    width: max-content;
+    margin: 2rem auto;
+}
+
+/* Section Showing management */
+#sec_1 {
+    /* display: none; */
+    height: 500px;
+    width: 100%;
+}
+
+#sec_2 {
+    display: none;
+    height: 500px;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+#sec_3 {
+    display: none;
+    height: 500px;
+    width: 100%;
+}
+
+#loader_img_div {
+    /* margin: 5rem auto; */
+    width: max-content;
+}
+
+#loader_img_div img {
+    width: 10rem;
+}
+
+
+/* Footer Section */
+footer {
+    text-align: center;
+    font-size: 1rem;
+    margin: 4rem;
 }

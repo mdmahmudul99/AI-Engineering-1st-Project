@@ -7,7 +7,52 @@
     <link rel="stylesheet" href="./index.css">
 </head>
 <body>
-    
+    <header>
+        <div>
+            <img src="./images/logo-dave-text.png" id="header_img" alt="My Stock Predictioni">
+        </div>
+    </header>
+
+    <main>
+        <section id="sec_1">
+            <form id="ticker_collecting_form">
+                <label for="ticker_input"> Add up to 3 stock tickers below to get a super accurate stock predictions report👇 </label>
+                <div id="input_div">
+                    <input type="text" id="ticker_input" placeholder="MSFT">
+                    <button id="plus_btn" type="submit">
+                        <img src="./images/add.svg" id="plus_img" alt="">
+                    </button>
+                </div>
+            </form>
+
+            <p id="ticker_showing_p">Your tickers will appear here...</p>
+
+            <button id="generate_report" disabled>
+                GENERATE REPORT
+            </button>
+
+            <p>Alaways correct 15% of the time!</p>
+        </section>
+
+        <section id="sec_2">
+            <div id="loader_img_div">
+                <img src="./images/loader.svg" alt="Loading...">
+            </div>
+            <p id="loading_time_p">Querying Stocks API...</p>
+        </section>
+        
+        <section id="sec_3">
+            <div id="report_div">
+                <h2>Stock Report</h2>
+                <p id="report_content"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; this is not a real financial advice!
+    </footer>
+
 
     <script src="./index.js"></script>
 </body>
