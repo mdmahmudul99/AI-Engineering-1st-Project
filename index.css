@@ -97,7 +97,6 @@ label {
 
 /* Section Showing management */
 #sec_1 {
-    /* display: none; */
     height: 500px;
     width: 100%;
 }
@@ -115,8 +114,32 @@ label {
     width: 100%;
 }
 
+#report_div {
+    width: 80%;
+    height: 90%;
+    background-image: linear-gradient(to bottom right,skyblue, pink);
+    margin: auto;
+    border-radius: 5px;
+    box-shadow: 5px 5px 20px black;
+}
+
+#sec_3 h2 {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    text-decoration: underline;
+}
+
+#sec_3 pre {
+    font-size: 1.2rem;
+    padding: 0.5rem;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    text-align: left;
+}
+
 #loader_img_div {
-    /* margin: 5rem auto; */
     width: max-content;
 }
 
