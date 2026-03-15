@@ -96,7 +96,7 @@ let tickerName = ""; // Declare tickerName in a broader scope to access it in mu
 function fetchDataPassing(stockData) {
     tickerName = stockData.ticker;
     
-    const question = `Here is the 3 days stock data for ${tickerName} : ${JSON.stringify(stockData.results[0])}. Based on this data you will predict and explain in 15 words or less, will the stock price go up or down tomorrow? And don't worry, it's just for fun not for financial advice.`;
+    const question = `Here is the 3 days stock data for ${tickerName} : ${JSON.stringify(stockData.results[0])}. Based on this data you will predict and explain in 35 words or less, will the stock price go up or down tomorrow? And don't worry, it's just for fun not for financial advice.`;
     OpenRouterAPIRequest(question);
 }
 
@@ -109,7 +109,7 @@ async function OpenRouterAPIRequest(question) {
         const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
             method: "POST",
             headers: {
-                Authorization: 'Bearer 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',
+                Authorization: 'Bearer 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',
                 "Content-Type": "application/json"
             },
             body: JSON.stringify ({
@@ -135,6 +135,7 @@ async function OpenRouterAPIRequest(question) {
 
             reportContentPre.textContent = `
 Ticker: ${tickerName}
+~
 ${data.choices[0].message.content}
             `;
             
