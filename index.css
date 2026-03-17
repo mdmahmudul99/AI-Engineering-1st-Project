@@ -12,7 +12,7 @@ html {
 
 body {
     height: 100vh;
-    width: 40rem;
+    width: 45rem;
     margin: auto;
 }
 
@@ -31,6 +31,7 @@ section {
 
 /* Header */
 
+
 header img {
     height: 10rem;
     width: 35rem;
@@ -42,7 +43,6 @@ header img {
 header div {
     height: 10rem;
     width: 35rem;
-    /* background-color: black; */
     margin: auto;
 }
 
@@ -124,6 +124,7 @@ label {
     display: none;
     height: 500px;
     width: 100%;
+    overflow: scroll;
 }
 
 #report_div {
@@ -133,6 +134,7 @@ label {
     margin: auto;
     border-radius: 5px;
     box-shadow: 5px 5px 20px black;
+    overflow: scroll;
 }
 
 #sec_3 h2 {
@@ -167,4 +169,181 @@ footer {
     text-align: center;
     font-size: 1rem;
     margin: 4rem;
+}
+
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 725px) {
+    html {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 540px) {
+     body {
+        width: 90%;
+     }
+}
+
+@media (max-width: 460px) {
+    html {
+        font-size: 10px;
+    }
+    
+    #sec_3 pre {
+        font-size: 20px;
+    }
+
+    body {
+        width: 100%;
+    }
+
+    #report_div {
+        width: 90%;
+    }
+
+    header img {
+        width: 42rem;
+        height: 12rem;
+    }
+
+    header div {
+        width: 42rem;
+        height: 12rem;
+    }
+}
+
+
+@media (max-width: 440px) {
+    html {
+        font-size: 9px;
+    }
+}
+
+@media (max-width: 385px) {
+    html {
+        font-size: 8px;
+    }
+
+    #sec_3 pre {
+        font-size: 17px;
+    }
+
+    footer {
+        font-size: 1.5rem;
+    }
+
+    label {
+        width: 80%;
+        font-size: 2rem;
+    }
+
+    #ticker_input {
+        width: 35rem;
+        height: 4rem;
+    }
+
+    #plus_btn {
+        width: 4rem; 
+        height: 4rem;
+    }
+
+    #plus_img {
+        width: 3rem;
+    }
+
+    p {
+        font-size: 1.8rem;
+    }
+
+    #generate_report {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 350px) {
+    html {
+        font-size: 7px;
+    }
+
+    #report_div {
+        width: 95%;
+    }
+}
+
+@media (max-width: 300px) {
+    html {
+        font-size: 6px;
+    }
+
+    #sec_3 pre {
+        font-size: 15px;
+    }
+
+    #sec_3 h2 {
+        font-size: 4rem;
+    }
+
+    label {
+        width: 90%;
+        font-size: 2.5rem;
+    }
+
+    #ticker_input {
+        height: 5rem;
+        width: 35rem;
+        font-size: 3.5rem;
+    }
+
+    #plus_btn {
+        width: 5rem; 
+        height: 5rem;
+    }
+
+    #plus_img {
+        width: 4rem;
+    }
+
+    p {
+        font-size: 2.2rem;
+    }
+
+    #generate_report {
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 260px) {
+    html {
+        font-size: 5px;
+    }
+
+    #sec_3 pre {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 215px) {
+    html {
+        font-size: 4px;
+    }
+
+    #sec_3 h2 {
+        font-size: 5rem;
+    }
+}
+
+@media (max-width: 170px) {
+    html {
+        font-size: 3px;
+    }
 }

@@ -96,7 +96,7 @@ let tickerName = ""; // Declare tickerName in a broader scope to access it in mu
 function fetchDataPassing(stockData) {
     tickerName = stockData.ticker;
     
-    const question = `Here is the 3 days stock data for ${tickerName} : ${JSON.stringify(stockData.results[0])}. Based on this data you will predict and explain in 35 words or less, will the stock price go up or down tomorrow? And don't worry, it's just for fun not for financial advice.`;
+    const question = `Here is the 3 days stock data for ${tickerName} : ${JSON.stringify(stockData.results[0])}. Based on this data you will predict and explain in around 60 words, will the stock price go up or down tomorrow? And don't worry, it's just for fun not for financial advice.`;
     OpenRouterAPIRequest(question);
 }
 
